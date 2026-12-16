@@ -1,0 +1,18 @@
+{
+  "StartUp": {
+    "Difficult": 5.0,
+    "LogToFile": false
+  },
+  "Distribution": {
+    "RagnarokStyle": true,
+    "Min": 15,
+    "Max": 150,
+    "AlignedToDifficulty": true
+  },
+  "ExcludedDinoBPs": [
+    "Titanosaur_Character_BP"
+  ],
+  "FixedSpawnLevels": {
+    "Strider": 150
+  }
+}

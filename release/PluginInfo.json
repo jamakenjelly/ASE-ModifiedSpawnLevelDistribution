@@ -1,0 +1,6 @@
+{
+  "FullName": "Modified Spawn Level Distribution (Aquatica-safe)",
+  "Description": "Raises the chance of higher-level wild creature spawns using temporary, Aquatica-safe level-distribution overrides. FixedSpawnLevels can also force a specific species to always spawn at one exact level (e.g. Strider only ever spawns at 150).",
+  "Version": 1.2,
+  "MinApiVersion": 3.56
+}

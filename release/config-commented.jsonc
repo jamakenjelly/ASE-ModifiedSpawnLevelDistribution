@@ -1,0 +1,42 @@
+{
+  "StartUp": {
+    // Server difficulty value, used to scale wild dino level caps the same
+    // way ARK's own DifficultyOffset does when AlignedToDifficulty is true,
+    // and to convert FixedSpawnLevels' values down to base-level units too.
+    "Difficult": 5.0,
+
+    // Logs a running count to the plugin's log file every 1000 wild spawn
+    // level calculations this plugin has adjusted.
+    "LogToFile": false
+  },
+  "Distribution": {
+    // true replaces a map's native 4-band wild level weighting with
+    // Ragnarok's own (a commonly-cited better distribution) whenever that
+    // map's bands match one of the two recognised native patterns
+    // (standard, or Scorched Earth-style wyvern).
+    "RagnarokStyle": true,
+
+    // Both present and > 0 - rescale Ragnarok's shape onto this range
+    // instead of its own fixed 3-30 (or 3-38 for wyverns) base-level span.
+    // Omit both to use that fixed span exactly as-is.
+    "Min": 15,
+    "Max": 150,
+    "AlignedToDifficulty": true
+  },
+  // Dino classes (substring match) that are never touched by this plugin -
+  // they keep their native spawn-level behavior untouched.
+  "ExcludedDinoBPs": [
+    "Titanosaur_Character_BP",
+    "Dino_BP2"
+  ],
+  // Species (substring match against the dino's full class name) forced to
+  // spawn at exactly this FINAL level every time, bypassing the whole
+  // band/weight system above entirely - checked first, before
+  // ExcludedDinoBPs and everything else. Value is the level you actually
+  // want to see in-game; this plugin converts it down to base-level units
+  // using Difficult the same way Distribution.Min/Max already do, so ARK's
+  // own difficulty multiplier lands back on exactly this number.
+  "FixedSpawnLevels": {
+    "Strider": 150
+  }
+}
